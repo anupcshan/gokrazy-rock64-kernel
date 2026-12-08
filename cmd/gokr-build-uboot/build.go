@@ -11,8 +11,8 @@ import (
 	"strconv"
 )
 
-const ubootRev = "40bafcab3bea0511eb3925da2f0fdc1df9758e3d"
-const ubootTS = 1795639653
+const ubootRev = "ddb50d58ee013903c11cb9a8f066cfe0b845b842"
+const ubootTS = 1796687518
 const trustedRepoRev = "10eb851f92acc67f7cdb955770e3bdced3026677"
 
 const (
